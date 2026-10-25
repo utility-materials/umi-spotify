@@ -14,4 +14,5 @@ jobs:
     with:
       project-id: ${{ vars.VERCEL_PROJECT_ID }}
       scope: utility-materials
-    secrets: inherit
+    secrets:
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
